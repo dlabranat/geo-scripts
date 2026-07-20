@@ -20,9 +20,9 @@ class Tool:
         """Define the tool parameters."""
         params = []
 
-        # Param 0: Shapefile del AGI
+        # Param 0: Shapefile AOI
         ota_shapefile = arcpy.Parameter(
-            displayName="Shapefile de la OTA",
+            displayName="Shapefile",
             name="ota_shapefile",
             datatype="DEFeatureClass",
             parameterType="Required",
