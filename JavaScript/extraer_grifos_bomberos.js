@@ -60,7 +60,7 @@
 
         posiblesVars.forEach(varName => {
             if (window[varName]) {
-                console.log(`📦 Encontrado: window.${varName}`);
+                console.log(`Encontrado: window.${varName}`);
                 console.log(window[varName]);
             }
         });
