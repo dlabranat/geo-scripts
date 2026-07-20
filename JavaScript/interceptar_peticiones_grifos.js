@@ -12,7 +12,7 @@
     window.fetch = function(...args) {
         const url = args[0];
 
-        console.log('📡 Fetch:', url);
+        console.log('Fetch:', url);
 
         return fetchOriginal.apply(this, args).then(response => {
             // Clonar para no consumir el stream
@@ -23,7 +23,7 @@
                 response.headers.get('content-type')?.includes('json')) {
 
                 responseClone.json().then(data => {
-                    console.log('📦 Datos recibidos de:', url);
+                    console.log('Datos recibidos de:', url);
                     console.log(data);
 
                     peticionesCapturadas.push({
@@ -66,7 +66,7 @@
                         const data = JSON.parse(xhr.responseText);
 
                         if (requestURL.match(/grifo|feature|geojson|wfs|geoserver|arcgis/i)) {
-                            console.log('📦 Datos XHR de:', requestURL);
+                            console.log('Datos XHR de:', requestURL);
                             console.log(data);
 
                             peticionesCapturadas.push({
