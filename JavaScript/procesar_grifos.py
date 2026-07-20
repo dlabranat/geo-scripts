@@ -11,7 +11,7 @@ from pathlib import Path
 
 def cargar_grifos(archivo_json):
     """Carga el archivo JSON de grifos"""
-    print(f"📂 Cargando {archivo_json}...")
+    print(f"Cargando {archivo_json}...")
     with open(archivo_json, 'r', encoding='utf-8') as f:
         grifos = json.load(f)
     print(f"Cargados {len(grifos):,} grifos")
@@ -40,7 +40,7 @@ def exportar_csv(grifos, archivo_salida):
         print("No hay grifos para exportar")
         return
 
-    print(f"💾 Exportando a {archivo_salida}...")
+    print(f"Exportando a {archivo_salida}...")
 
     # Obtener todas las claves
     keys = list(grifos[0].keys())
@@ -107,7 +107,7 @@ def mostrar_estadisticas(grifos):
     # Diámetros
     diametros = [g.get('diam_grifo') for g in grifos if g.get('diam_grifo')]
     if diametros:
-        print(f"\n🔧 Diámetros de grifo: {sorted(set(diametros))}")
+        print(f"\nDiámetros de grifo: {sorted(set(diametros))}")
 
 def main():
     # Verificar argumentos
