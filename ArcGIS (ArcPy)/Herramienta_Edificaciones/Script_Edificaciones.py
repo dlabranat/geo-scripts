@@ -2,7 +2,7 @@
 # ---------------------------------------------------------------------------
 # Script_Edificaciones.py
 # Descripción: Construye edificaciones a partir de capas de entrada
-# Autor: Raster4 (modificado por Daniel Labraña)
+# Autor: Daniel Labraña
 # Fecha de edición: 13/05/2025
 # ---------------------------------------------------------------------------
 
